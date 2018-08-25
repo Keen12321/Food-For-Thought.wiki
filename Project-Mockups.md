@@ -1,0 +1,3 @@
+* [Restaurant Login Page](https://github.com/PC-FEE-Summer-2018/capstone/blob/master/mockups/service-projects-mocks-v1-login-restaurant.jpg)
+* [Delivery Login Page](https://github.com/PC-FEE-Summer-2018/capstone/blob/master/mockups/service-projects-mocks-v1-login-delivery.jpg)
+* [Delivery Home Page](https://github.com/PC-FEE-Summer-2018/capstone/blob/master/mockups/service-projects-mocks-v1-home-delivery.jpg)
