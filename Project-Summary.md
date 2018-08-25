@@ -18,7 +18,7 @@ DELIVERY APP: Home
 DELIVERY APP: Navigation Screen
 * Map + Pin for current target
 * Info section with info on next target
-* Skip pickup button (if target is resturant) - sets target to next restaurant or the food bank if no pickups left
+* Skip pickup button (if target is restaurant) - sets target to next restaurant or the food bank if no pickups left
 * Accept Food button (if target is restaurant) - opens modal
 * Exit to home button - goes to home screen
 
